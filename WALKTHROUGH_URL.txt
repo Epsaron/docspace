@@ -1,0 +1,4 @@
+# Replace the line below with your actual recorded walkthrough video URL (Loom, YouTube Unlisted, etc.).
+# Do not commit a fabricated URL.
+
+RECORDED_WALKTHROUGH_URL_PENDING
